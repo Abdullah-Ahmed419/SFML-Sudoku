@@ -1,10 +1,21 @@
+# Build files
 *.out
 *.o
 *.obj
 
+# Build directories
+
+build/
+
+# VS Code
+
 .vscode/
 
-*.log
+# Windows
 
+*.log
 *.tmp
+
+# Cache
+
 *.cache
